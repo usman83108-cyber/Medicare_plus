@@ -1,7 +1,7 @@
 services:
   - type: web
     name: medicareplus
-    runtime: bun
+    runtime: node
     plan: free
     buildCommand: bun install --frozen-lockfile && bun run build
     startCommand: bun run start
