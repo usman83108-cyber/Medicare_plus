@@ -1,0 +1,1 @@
+CREATE INDEX dose_logs_medicine_id_idx ON public.dose_logs (medicine_id);
